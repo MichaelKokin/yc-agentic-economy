@@ -96,6 +96,27 @@ startups are YC's Industrials sector: 63 companies (10.2%) in 2025, 167 (19.5%) 
 | 2025 | 619 | 72.5% | 80.6% | 40.2% | 9.2% | 10.3% | 2.7% | 9.0% | 65.3% | 4 | 47.6% |
 | 2026 | 855 | 69.9% | 83.3% | 43.2% | 14.2% | 19.2% | 4.8% | 9.4% | 56.5% | 3 | 68.6% |
 
+## Recount on December 2, 2026
+
+The fall batch's Demo Day was on December 2. `data/recount-2026-12-02/` holds the directory as of that day
+(yc-oss/api commit `2a0b9f33f005c23af11509e86d6310777310a4f2`, `last_updated` 2026-12-02T19:16:46Z) and the same
+script's output. The study and every number above keep the November 23 snapshot.
+
+| 2026 batches | Nov 23 | Dec 2 |
+|---|---|---|
+| Companies | 855 | 852 |
+| Products for agents (`agent_infra`) | 121 (14.2%) | 125 (14.7%) |
+| Deliver services with AI (`sas_firm`) | 36 | 35 |
+| Industrials (YC sector) | 167 (19.5%) | 167 (19.6%) |
+| Agent-to-agent commerce (`m2m`) | 7 | 7 |
+| F26 companies | 238 | 238 |
+| F26 products for agents | 35 (14.7%) | 38 (16.0%) |
+
+All 21 batches: 4,720 → 4,718 companies. In F26, Definite and Risklytics left the directory, Ergodex AI and Nutation
+Research joined. Incandor and Uno Wallet (X26) left; Bidflow moved from W26 to S25. 131 of the F26 companies changed
+the wording of their descriptions, so part of the shift comes from new wording. `f26_rfs_manual.csv` still describes
+the November 23 directory.
+
 ## License
 
 Code — MIT (`LICENSE`). Processed data — CC BY 4.0 (please cite «Michael Kokin / AIGENCY, State of AI
